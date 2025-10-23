@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<JustCyber>Love Bopche — Cybersecurity Portfolio</title>
+<meta name="description" content="Cybersecurity portfolio — projects, contact, skills." />
+<style>
+  :root{
+    --bg:#0b0f14; --card:#0f1720; --muted:#9aa6b2; --accent:#7c3aed;
+    --glass: rgba(255,255,255,0.03);
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:linear-gradient(180deg,#05060a 0%,var(--bg) 100%);color:#e6eef6;line-height:1.5}
+  .wrap{max-width:980px;margin:36px auto;padding:24px}
+  header{display:flex;align-items:center;gap:16px}
+  .avatar{width:84px;height:84px;border-radius:12px;background:linear-gradient(135deg,#1f2937,#111827);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:28px;color:var(--muted)}
+  h1{margin:0;font-size:28px}
+  p.lead{color:var(--muted);margin-top:6px;margin-bottom:18px}
+  .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:14px;padding:18px;margin:16px 0;box-shadow:0 6px 18px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  .skill{padding:10px;border-radius:10px;background:var(--glass);display:flex;justify-content:space-between;align-items:center}
+  .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#5b21b6);color:#fff;text-decoration:none;font-weight:600}
+  footer{color:var(--muted);font-size:13px;margin-top:28px;text-align:center}
+  @media(max-width:720px){.grid{grid-template-columns:1fr}.avatar{width:68px;height:68px;font-size:22px}}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="avatar">YN</div>
+      <div>
+        <h1>Love Bopche — Cybersecurity Enthusiast</h1>
+        <p class="lead">Student • Web & Cloud Security • Bug Bounty learner — I build small labs & secure apps.</p>
+        <a class="btn" href="#projects">My Projects</a>
+      </div>
+    </header>
+
+    <section class="card" id="about">
+      <h2>About</h2>
+      <p class="lead">I am an aspiring cybersecurity professional. I practice on local labs (DVWA, Juice Shop) and learn tools like sqlmap, Burp, and Metasploit. This site is my public portfolio.</p>
+      <div style="margin-top:12px" class="grid">
+        <div class="skill">Location <span style="color:var(--muted)">India</span></div>
+        <div class="skill">Email <span style="color:var(--muted)">rehanshaikh82576@gmail.com</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="projects">
+      <h2>Projects</h2>
+      <ul>
+        <li><strong>Local Pentest Lab</strong> — DVWA + bWAPP setup with snapshots.</li>
+        <li><strong>SQLi Demo App</strong> — small vulnerable PHP page for sqlmap practice.</li>
+        <li><strong>Cloud Security Notes</strong> — Gists & writeups (link to your GitHub).</li>
+      </ul>
+    </section>
+
+    <section class="card" id="skills">
+      <h2>Skills</h2>
+      <div class="grid">
+        <div class="skill">Web Security <span>SQLi, XSS</span></div>
+        <div class="skill">Tools <span>sqlmap, Burp, Nmap</span></div>
+        <div class="skill">Languages <span>Python, Bash</span></div>
+        <div class="skill">Cloud <span>Basics: AWS/GCP</span></div>
+      </div>
+    </section>
+
+    <section class="card" id="contact">
+      <h2>Contact</h2>
+      <p class="lead">Want to collaborate or give feedback? Reach me at <strong>youremail@example.com</strong> or link to <a href="https://github.com/" target="_blank" style="color:var(--accent)">GitHub</a>.</p>
+      <a class="btn" href="mailto:youremail@example.com">Email me</a>
+    </section>
+
+    <footer class="card">
+      <small>Built by you • Hosted for free — replace text & images with your info and redeploy.</small>
+    </footer>
+  </div>
+</body>
+</html>
